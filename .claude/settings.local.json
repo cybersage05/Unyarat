@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v magick)",
+      "Bash(command -v convert)",
+      "Bash(command -v python)",
+      "Bash(command -v python3)",
+      "Bash(python -c \"import PIL; print\\('PIL', PIL.__version__\\)\")",
+      "Bash('/c/Program Files/Python312/python' -c ' *)",
+      "Bash(cat)",
+      "Bash(\"/c/Program Files/Python312/python\" /tmp/process2.py)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -sI --max-time 15 \"https://fonts.googleapis.com/css2?family=Jost&display=swap\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(awk '{print $5, $9}')",
+      "Bash(\"/c/Program Files/Python312/python\" -)"
+    ]
+  }
+}
